@@ -1,7 +1,7 @@
 # Building from Source
 
 > [!NOTE]
-> **Current state: milestone M0 (scaffold).** The project builds, loads into Minecraft and passes its bootstrap tests, but it has no gameplay yet: no blocks or items are registered. The jar is useful only for development. See [Roadmap](Roadmap).
+> **Current state: 1.0.0-rc.1.** A build from `main` gives the same mod as the [releases](https://github.com/denfry/Prompt_Critical/releases); players can take the released jar instead. See [Roadmap](Roadmap).
 
 Prompt Critical is a Minecraft **1.21.1** mod for **NeoForge**, built with Gradle and [ModDevGradle](https://github.com/neoforged/ModDevGradle). This page covers building the jar, running a development client or server, the test tasks, and the CI pipeline.
 
@@ -159,4 +159,4 @@ The pull request template asks contributors to confirm:
 - [Architecture](Architecture) — modules, dependency rules, planned simulation design
 - [Art-Pipeline](Art-Pipeline) — regenerating models and textures
 - [Getting-Started](Getting-Started) — installing and playing
-- [Roadmap](Roadmap) — what comes after M0
+- [Roadmap](Roadmap) — milestones and what comes next

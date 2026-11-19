@@ -6,12 +6,12 @@ power, oil and gas, chemistry and finally nuclear power, each industry feeding t
 and a control system the player designs and builds: relay cabinets, analog computers,
 PLCs and a SCADA on CC: Tweaked computers. Mechanics run through Create 6.
 
-![Reactor core models](https://raw.githubusercontent.com/denfry/Prompt_Critical/main/art/preview/sheets/models_core.png)
+![Boiler room: Lancashire boiler, chain grate stoker and steam engine](https://raw.githubusercontent.com/denfry/Prompt_Critical/main/art/preview/readme/boiler_room.jpg)
 
-> [!WARNING]
-> **Pre-alpha.** The project is at milestone M0: build skeleton, CI and placeholder art.
-> Pages marked *Design stage* describe planned mechanics from the design document, not
-> features you can play. See [Roadmap](Roadmap).
+> [!NOTE]
+> **1.0.0-rc.1 is out.** All five eras, I0 to I4, every reactor tier from the graphite pile to the
+> sodium fast reactor, the plant I&C, operations and accident layers are in the game.
+> Download the jar from the [releases page](https://github.com/denfry/Prompt_Critical/releases/latest). Balance values are not final yet.
 
 ## Start here
 
@@ -19,7 +19,8 @@ PLCs and a SCADA on CC: Tweaked computers. Mechanics run through Create 6.
 |---|---|
 | understand what the mod is about | [Overview and Design Pillars](Overview-and-Design-Pillars) |
 | see how a playthrough progresses | [Progression](Progression) |
-| run the current build | [Getting Started](Getting-Started), [Building from Source](Building-from-Source) |
+| install and play | [Getting Started](Getting-Started) |
+| build it yourself | [Building from Source](Building-from-Source) |
 | know what comes when | [Roadmap](Roadmap) |
 | get quick answers | [FAQ](FAQ) |
 

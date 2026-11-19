@@ -1,7 +1,7 @@
 # Player Content
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M2 for the handbook and first advancements; M13 for world structures, the full advancement set and decor).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 The other design sections describe how the industrial complex **works**. This page covers what you **see and do** around the physics: how you find out what to build next, how progress is marked, where you can practice before a mistake becomes an accident, what you find in the world, what instruments are made of, and how you decorate your station. The fuel cycle alone takes 60–100 hours and dozens of machines, and the industry ladder doubles that — without this layer a newcomer would give up on the first evening.
 

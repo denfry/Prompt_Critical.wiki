@@ -1,7 +1,7 @@
 # Oil and Gas
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M8).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Oil and gas is industrial era **I2**. You find a hydrocarbon trap with seismic and well logs, drill into it with real mud weight and a blowout preventer, produce oil and gas, separate and stabilize them, send them through pipelines with cathodic protection, and process them in an oil refinery and a gas processing plant. The products feed the rest of the complex: diesel for the reactor's emergency generators, sulfur for uranium leaching, helium for fuel rods, needle coke for reactor graphite, transformer oil for the grid, ethane and propylene for chemistry.
 

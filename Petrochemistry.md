@@ -1,7 +1,7 @@
 # Petrochemistry
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M9; chemical accidents arrive with M10).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Petrochemistry and basic chemistry is industrial era **I3**. It turns refinery and gas-plant streams into ethylene and propylene, salt into chlorine and caustic soda, natural gas into hydrogen and methanol, and all of these into polymers, resins and special chemicals. Many of its products are gates for other industries: polyethylene becomes cross-linked `xlpe` cable for 110 kV lines, PTFE seals handle UF₆ and HF, ion-exchange resins capture uranium, and tributyl phosphate is the PUREX extractant.
 

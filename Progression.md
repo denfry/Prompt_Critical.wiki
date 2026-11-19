@@ -1,7 +1,7 @@
 # Progression
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (eras arrive over milestones M2–M13; reactor tiers T0 at M4, T1 at M5, T2a at M9, T3/T4 at M15).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical has three progression ladders that run in parallel:
 

@@ -1,7 +1,7 @@
 # Reactor Physics
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M1 for the headless simulation core; M4 for the T0 pile in the world, M5 for thermal hydraulics with Create, M9 for the T2a reactor with xenon and samarium).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 The reactor in Prompt Critical is not a block with a fuel slot and an output rate. It is a multiblock whose behavior is computed from real equations: point kinetics with six groups of delayed neutrons, a lattice model that derives criticality from what you built, temperature and void feedbacks, xenon and samarium poisoning, decay heat by the ANS-5.1 standard, and thermal hydraulics with boiling and the boiling crisis.
 

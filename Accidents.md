@@ -1,7 +1,7 @@
 # Accidents
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M10: accident models, containment, `DamageBudget`, server damage modes).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Accidents in Prompt Critical are not scripted events. There is no "LOCA button" and no meltdown animation. A pipe breaks — because you broke it, because pressure exceeded its strength, because it wore out, because a creeper exploded next to it — and then the ordinary physics of the plant takes over: flashing, blowdown, boiling crisis, zirconium oxidation, hydrogen, fuel damage. Whatever happens next emerges from the same models that run the plant every tick.
 

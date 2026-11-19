@@ -1,7 +1,7 @@
 # Environment and Economy
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M13 for ecology and economy; oil spills and spill response arrive with M10).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Industries are linked by products; this page links them by **consequences and price**. A coal plant in era I1 is cheap but dirty: haze, yellowing leaves, coughing, acid rain, faster corrosion of tanks. Electrostatic precipitators, flue-gas desulfurization and SCR fix that, but cost grid power, reagents and spare parts. From era I2, CO₂ quotas make nuclear power economically attractive. A commodity exchange sets prices but is not a money printer: with elastic demand, revenue grows slower than volume.
 

@@ -1,7 +1,7 @@
 # Operations and Safety
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M10).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 At real plants most serious incidents happen not in normal operation but in **deviations from it**: maintenance, startup, shift change, a temporary bypass. Prompt Critical turns these moments into mechanics. Hazardous energy is isolated with a personal lock, work goes ahead under a permit, the atmosphere is checked with an instrument, pressure goes to the flare, and fires are fought by a system you designed. Mistakes lead to realistic consequences, and hazards are recognized through instruments.
 

@@ -1,7 +1,7 @@
 # Architecture
 
 > [!NOTE]
-> **Current state: milestone M0 (scaffold).** The Gradle modules, build, CI, server config spec, API holder and architecture tests exist. The simulation itself (`SimulationWorld`, physics, sensors, networking) is design only. Sections below mark what is **implemented** and what is **planned**. See [Roadmap](Roadmap).
+> **Current state: 1.0.0-rc.1.** The simulation, networking, sensors and the Create and CC: Tweaked bindings are implemented. The **implemented** and **planned** marks below date from milestone M0 and lag behind the code; the code is the reference. See [Roadmap](Roadmap).
 
 Prompt Critical separates a pure-Java simulation domain from the Minecraft binding. The simulation can be unit-tested and benchmarked without starting the game, and Minecraft code cannot leak into physics.
 

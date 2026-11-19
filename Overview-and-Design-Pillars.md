@@ -1,7 +1,7 @@
 # Overview and Design Pillars
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M0 is in progress; gameplay starts at M1–M2).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical (working alternative title "Create: SCRAM") is a Minecraft NeoForge mod about an **industrial complex "from coal mine to closed nuclear fuel cycle"**. It treats power generation, oil and gas, metallurgy and chemistry as engineering disciplines rather than "a block that outputs RF".
 

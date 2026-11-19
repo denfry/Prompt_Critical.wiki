@@ -1,7 +1,7 @@
 # Nuclear Fuel Cycle
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M4 for the simplified ore → metal chain of the T0 pile; M9 for hydrometallurgy, conversion, the centrifuge cascade and fuel assemblies; M12 for spent fuel storage, PUREX, MOX and disposal).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 The nuclear fuel cycle is the top of the industry ladder. You find uranium with a radiometer, mine and leach it into yellowcake, refine and convert it to UF₆, enrich it in a cascade of gas centrifuges spun by Create shafts, press and sinter pellets, load them into zirconium tubes and build fuel assemblies. After the reactor, spent fuel cools in a pool, goes to dry casks or a hot cell for PUREX reprocessing, plutonium becomes MOX, and high-level waste is vitrified and buried in a geological repository.
 

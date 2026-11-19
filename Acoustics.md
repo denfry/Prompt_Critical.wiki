@@ -1,7 +1,7 @@
 # Acoustics
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M11).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 In Prompt Critical sound is an **information channel** about the state of the plant. An experienced player "hears" the station the way a real plant rounds operator does: a change in pump noise means cavitation, a whistle means a leak, clicking means heat-up. The same physics drives vibration diagnostics, bearing wear and predictive maintenance.
 

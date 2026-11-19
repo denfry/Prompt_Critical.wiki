@@ -1,7 +1,7 @@
 # Automation Platform
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M3 for relays A1 and analog computers A2; M6 for PLC/SIS A3, CC integration A4, historian and digital twin).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 In Prompt Critical, plant I&C (process control) is gameplay. The mod supplies parts: relays, operational amplifiers, I/O modules, PLC function blocks. You design the circuits, interlocks, tuning and algorithms. Protection must work independently of Lua and of PLC programs.
 

@@ -1,7 +1,7 @@
 # Energy Grid
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestones M2, M3, M5, M8–M9; hydro and CHP are backlog).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical has its own AC power grid. It is not a Forge Energy (FE) pipe with a different name: buses have voltage, the grid has frequency and inertia, generators must be synchronized, faults are cleared by protection relays, and a frequency collapse can black out your whole site. FE from other mods connects at the edge through a converter block, but it cannot run or hold up the grid.
 

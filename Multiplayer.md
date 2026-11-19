@@ -1,7 +1,7 @@
 # Multiplayer
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M10 for `DamageBudget`, containment and server modes).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical simulates reactors that can melt down, vessels that can burst and plumes that can drift onto a neighbour's base. On a shared server that needs firm limits. This page covers how the mod keeps a server safe and fair: server modes, the `DamageBudget` that caps all world damage, containment strength, contamination limits, anti-griefing, handling of unloaded chunks and offline owners, the station log, roles, economic balance and difficulty levels.
 

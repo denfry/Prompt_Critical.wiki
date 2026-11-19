@@ -1,7 +1,7 @@
 # Isotopes and RTG
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M12: irradiation channels, Co-60, Ir-192, Am-Be, Pu-238, RTGs, neutron transmutation doping, TRIGA; transportable reactors at M15).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Why build a reactor other than for power? With the default `W_PER_SU`, a nuclear unit loses to Create steam engines on construction cost. So the reactor has to give you something nothing else can: **neutrons**. Neutron flux turns targets into isotopes, and isotopes become tools for other industries:
 

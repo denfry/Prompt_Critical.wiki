@@ -1,7 +1,7 @@
 # Coal and Metallurgy
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M2 for coal and the mine, M3 for steel, air separation and water treatment).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Coal and steel are the first two eras of the industrial complex: **I0 "Coal and Steam"** and **I1 "Steel and Power"**. You dig coal out of a gassy mine, wash it, burn it under a boiler, coke it, smelt iron, make steel and pipe, refine aluminium and copper, separate air into oxygen, nitrogen and argon, and treat water for every boiler and cooling tower in the complex. Almost every later industry needs something from here: pipe for wells, steel for reactor vessels, coke-oven pitch for reactor graphite, cobalt and iridium for isotope targets.
 

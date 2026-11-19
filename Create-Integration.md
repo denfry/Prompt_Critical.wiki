@@ -1,7 +1,7 @@
 # Create Integration
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M5; centrifuges arrive with M9, refueling and cranes with M12).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical uses the kinetic network of **Create 6** as the mechanical power source for its rotating machines: main coolant pumps, feedwater pumps, control rod drives, gas centrifuges, fans, the refueling machine and cranes. The turbine can also act as a Create source.
 

@@ -1,7 +1,7 @@
 # SCADA and HMI
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M6; analog desks start earlier, with relays A1 and analog computers A2 in M3).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 This page covers the operator side of plant I&C: control desks, panel instruments, CC: Tweaked monitors used as operator displays, the `pcui` Lua library, alarm management, redundancy, and the main and remote control rooms.
 

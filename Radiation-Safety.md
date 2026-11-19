@@ -1,7 +1,7 @@
 # Radiation Safety
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M7: radiation field, shielding, dosimeters, dose tracking, contamination and decontamination).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Radiation in Prompt Critical is not a damage aura around a glowing block. It is a computed field: every source has a photon spectrum in six energy groups and a neutron term; every block between the source and you attenuates it according to its material and thickness; dose builds up in a personal dose record with real biological effects; and spilled activity becomes contamination that spreads with rain, wind, rivers, boots and items.
 

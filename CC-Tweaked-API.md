@@ -1,7 +1,7 @@
 # CC: Tweaked API
 
 > [!NOTE]
-> **Design stage.** This page describes planned mechanics from the design document. Not implemented yet — see [Roadmap](Roadmap) (milestone M6).
+> **In the game since 1.0.0-rc.1.** This page follows the design document; where the mod differs in detail, the engineering handbook in game is the reference.
 
 Prompt Critical exposes its plant equipment to [CC: Tweaked](https://tweaked.cc/) computers as peripherals whose type names start with `pc_`. The design principle is "the mod gives you registers, not ready-made controllers": you write the regulators, sequencers and alarm logic yourself in Lua.
 

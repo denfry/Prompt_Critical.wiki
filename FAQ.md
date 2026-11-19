@@ -2,8 +2,8 @@
 
 ### Can I play it?
 
-Not yet. The repository contains the build skeleton, CI and placeholder art; the
-mechanics exist as a detailed design, summarized on this wiki. Gameplay starts with milestone M2. See [Roadmap](Roadmap).
+Yes. 1.0.0-rc.1 is on the [releases page](https://github.com/denfry/Prompt_Critical/releases/latest) with every era from coal and steam to the
+closed fuel cycle. Balance is not final, so back up worlds before updating. See [Getting Started](Getting-Started).
 
 ### Why NeoForge and not Fabric?
 

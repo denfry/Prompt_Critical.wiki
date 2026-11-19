@@ -1,16 +1,16 @@
 # Getting Started
 
-> [!WARNING]
-> **Pre-alpha.** There is no release yet and no gameplay in the current build.
-> The project is at milestone M0 (build skeleton). This page describes how to get the
-> development build running and what to expect.
+> [!NOTE]
+> **1.0.0-rc.1 is out.** Balance values are not final yet. Back up your worlds before updating:
+> the release notes list the breaking changes.
 
-## What you can do today
+## Installing
 
-- Build the mod from source and launch a development client with Create and CC: Tweaked loaded.
-- Run the unit, architecture and GameTest suites.
-- Browse the ~270 placeholder block models and their preview sheets in [Art Pipeline](Art-Pipeline). They are resource files only; no blocks or items are registered in game yet.
-- Read the design: start with [Overview and Design Pillars](Overview-and-Design-Pillars), then [Progression](Progression).
+1. Install Minecraft 1.21.1 with NeoForge 21.1.259 or newer, running on Java 21.
+2. Download `promptcritical-*.jar` from the [latest release](https://github.com/denfry/Prompt_Critical/releases/latest) and put it into `mods/`
+   together with Create 6.0.11+. Add CC: Tweaked 1.120.2+ for Lua computers and the DCS/SCADA level.
+3. Start a world. The engineering handbook explains every machine and holds the route of tasks;
+   the first era, coal and steam, starts at the coal mine. [Progression](Progression) shows the whole ladder.
 
 ## Requirements
 
@@ -26,7 +26,7 @@ Planned optional integrations: JEI or EMI, Jade, Serene Seasons, Simple Voice Ch
 Sound Physics Remastered, Xaero's Minimap / World Map, Distant Horizons. All of them
 will be soft dependencies.
 
-## Running a dev client
+## Running a dev client from source
 
 ```bash
 git clone https://github.com/denfry/Prompt_Critical.git

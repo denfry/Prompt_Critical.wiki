@@ -1,7 +1,7 @@
 # Art Pipeline
 
 > [!NOTE]
-> **Current state: placeholder art.** A generated placeholder set exists for every block, item and fluid in the registries of design sections 00–05: 269 block models, 46 moving partial models, 94 item icons, 35 fluids and 9 armor layers. None of it is final art, and the blocks are not yet registered in code. A further 267 assets from the later design sections are in the backlog. See [Roadmap](Roadmap).
+> **Current state: 1.0.0-rc.1.** Many machines are now redrawn by hand in Blockbench; the rest still use the generated placeholder set described below, whose counts date from October 2026. `art/hand_models.json` in the repository lists the hand-made models. See [Roadmap](Roadmap).
 
 All models and textures for Prompt Critical are made in **Blockbench**. No other model editor is used, and code does not generate geometry. The exceptions are dynamic elements drawn by block entity renderers (BER): gauge needles, chart recorder paper and liquid levels.
 
