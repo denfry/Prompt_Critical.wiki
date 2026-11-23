@@ -30,6 +30,18 @@ Milestones follow the industry ladder (see [Progression](Progression)), but the 
 
 Section numbers refer to the design document (private): 00 overview, 01 physics, 02 production chain, 03a–03d Create/CC/SCADA/automation, 04a–04d acoustics/radiation/accidents/multiplayer, 05 architecture, 07 grid, 08 coal and metallurgy, 09 oil and gas, 10 petrochemistry, 11 player content, 12 isotopes, 13 operations, 14 environment and economy.
 
+## Planned: modpack, licensing and space
+
+None of this is released. See [Modpack](Modpack) for the overview.
+
+| Item | Status | Content |
+|---|---|---|
+| **Modpack** | in design | A pack built on Prompt Critical, longer and harder than GregTech: New Horizons, with the length coming from distinct stages. AE2 with addons, Integrated Dynamics and Tunnels, a compact router and Create: Steam 'n' Rails serve logistics, storage and control only and are gated into eras |
+| **Licensing and commissioning profile** | first milestone in development | Era licences held by a team. A new unit kind starts only after tests on the real equipment and written instructions; passing an era's acceptance unlocks the next era |
+| **Space eras I5 to I8** | in design | Rockets from passported parts, flight software on CC: Tweaked, a station with real microgravity, the Moon and Mars from NASA elevation data, a x1000 orbital clock (Moon about 4 minutes, Mars about 6 hours) |
+
+The modpack ships whole, space included, with no date. Parts of it reach the mod in regular updates first.
+
 ## Art pipeline by milestone
 
 Each model is needed at the milestone where its block first appears in the world. The source of truth for art work is the art registry in each GDD section plus a consolidated art backlog, with statuses `TODO → PLACEHOLDER → MODELED → DONE`. Existing placeholders (269 models, 46 partial models) cover the registries of sections 00–05. See [Art-Pipeline](Art-Pipeline).

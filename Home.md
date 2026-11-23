@@ -22,6 +22,7 @@ PLCs and a SCADA on CC: Tweaked computers. Mechanics run through Create 6.
 | install and play | [Getting Started](Getting-Started) |
 | build it yourself | [Building from Source](Building-from-Source) |
 | know what comes when | [Roadmap](Roadmap) |
+| read about the planned modpack and space eras | [Modpack](Modpack) |
 | get quick answers | [FAQ](FAQ) |
 
 ## The complex

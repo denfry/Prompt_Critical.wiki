@@ -9,6 +9,7 @@
 **Design**
 - [Overview and Design Pillars](Overview-and-Design-Pillars)
 - [Progression](Progression)
+- [Modpack (planned)](Modpack)
 
 **Nuclear**
 - [Reactor Physics](Reactor-Physics)
